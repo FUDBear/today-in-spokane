@@ -37,13 +37,16 @@ iOS 26, or offline on a phone without Apple Intelligence) the app reads the ques
 - **App Check:** AI Logic only answers apps that pass App Check. Debug builds use the debug provider:
   the first launch prints `App Check debug token: '…'` to the Xcode console; add it under
   App Check > Apps > the iOS app > Manage debug tokens. Never commit a debug token.
-- Release builds need a production provider (App Attest) registered before the cloud model will
-  answer them; the on-device model needs none of this.
+- Release builds use **App Attest** (`AppAttestFactory` in `SpokaneNewsAlertsApp.swift`, the
+  `appattest-environment` entitlement set to `production`). Register the iOS app under App Check >
+  Apps > App Attest. The on-device model needs none of this.
 
-**App Store builds do not use the cloud model yet** (`AskModel.usesCloud` is true only in debug
-builds). They read a question on the iPhone when it has Apple Intelligence, and by its words when
-it doesn't, so nothing is sent to Google. Turn it on once AI Logic is on in the console, the app
-has App Attest, and the privacy page says a question may be sent to Google.
+**Since 1.1.2 every build uses the whole hybrid** (`AskModel.usesCloud` is always true). An iPhone
+with Apple Intelligence reads a question itself and only falls back to Gemini when its model
+fails. An iPhone without it sends the question's words (and today's date) to Gemini. The search
+box says which before anything is sent, and the privacy page says a question may be sent to
+Google. With AI Logic off or App Check failing, Gemini's error falls back to reading the words.
+Up to 1.1.1, App Store builds never asked Gemini.
 
 ## Trying it
 

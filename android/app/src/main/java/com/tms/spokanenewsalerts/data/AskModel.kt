@@ -52,12 +52,11 @@ class AskModel(private val context: Context, private val scope: CoroutineScope) 
         private set
 
     /**
-     * Whether a question may go to Gemini when the phone can't read it. Debug builds only for now:
-     * a Play build stays on the phone until the app has a production App Check provider (Play
-     * Integrity), Play's Data safety form says a question may be sent to Google, and the owner
-     * turns this on (docs/ASK.md). Then this becomes true for every build.
+     * Whether a question may go to Gemini when the phone can't read it: in every build, since
+     * 1.1.0. Play builds pass App Check with Play Integrity and debug builds with a debug token
+     * (`AppCheckSetup`). The Ask screen says so before anything is sent ([readerNote]).
      */
-    val usesCloud: Boolean get() = BuildConfig.DEBUG && isConfigured
+    val usesCloud: Boolean get() = isConfigured
 
     private val isConfigured: Boolean get() = FirebaseSupport.isConfigured(context)
     private var status: OnDeviceModelStatus = OnDeviceModelStatus.UNAVAILABLE

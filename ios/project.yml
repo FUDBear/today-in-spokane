@@ -10,7 +10,7 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "1.1.1"
+    MARKETING_VERSION: "1.1.2"
     CURRENT_PROJECT_VERSION: "1"
     CODE_SIGN_STYLE: Automatic
     DEVELOPMENT_TEAM: YOUR_TEAM_ID
@@ -98,6 +98,8 @@ targets:
           - Default
         com.apple.security.application-groups:
           - group.com.tms.spokanenewsalerts
+        # App Check for App Store builds (AppAttestFactory): Firebase AI Logic only answers apps that pass it.
+        com.apple.developer.devicecheck.appattest-environment: production
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.tms.spokanenewsalerts

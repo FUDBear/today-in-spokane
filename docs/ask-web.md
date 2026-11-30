@@ -45,18 +45,15 @@ never asks downloads none of them.
     app > Manage debug tokens. To reuse one token, put it in `web/.env.local` as
     `VITE_APPCHECK_DEBUG_TOKEN` (that file is never committed). Never commit a debug token.
 
-**The live site does not use the cloud model yet** (`usesCloud` in `web/src/askModel.js` is true
-only when the site is run locally). It reads a question in the browser when the browser has a
-model, and by its words when it doesn't, so nothing is sent to Google. That is the iPhone's rule
-for App Store builds and Android's for Play builds. Three things have to be true first, and all
-three are the owner's call:
+**The live site uses the full hybrid path** (since Nov 30). It reads a question in the browser when
+the browser has a model, and sends it to Gemini when it doesn't. That needs:
 
-- the privacy page says a question may be sent to Google (`web/public/privacy.html` does, since
+- the privacy page to say a question may be sent to Google (`web/public/privacy.html` does, since
   Nov 28);
-- the site has a real App Check provider, not a debug token: register the web app under App Check
-  with reCAPTCHA, and put the site key (it is public) in `web/.env.production` as
-  `VITE_APPCHECK_ENTERPRISE_KEY` (reCAPTCHA Enterprise) or `VITE_APPCHECK_V3_KEY` (reCAPTCHA v3);
-- the owner turns it on: `VITE_ASK_CLOUD=1` in `web/.env.production`.
+- a real App Check provider, not a debug token: the web app is registered under App Check with
+  reCAPTCHA v3, and its site key (which is public) is `VITE_APPCHECK_V3_KEY` in the deploy's
+  environment;
+- `VITE_ASK_CLOUD=1` in the deploy's environment.
 
 ## What a model's reading is held to
 

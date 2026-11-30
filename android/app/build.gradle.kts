@@ -80,8 +80,9 @@ dependencies {
     implementation("com.google.firebase:firebase-ai:18.2.0")
     implementation("com.google.firebase:firebase-ai-ondevice:16.0.0-beta08")
     // AI Logic only answers apps that pass App Check. Debug builds use a debug token (src/debug); release builds
-    // do not ask the cloud yet, so they carry no App Check provider (src/release).
-    debugImplementation("com.google.firebase:firebase-appcheck")
+    // use Play Integrity (src/release).
+    implementation("com.google.firebase:firebase-appcheck")
+    implementation("com.google.firebase:firebase-appcheck-playintegrity")
     debugImplementation("com.google.firebase:firebase-appcheck-debug")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.11.0")
     implementation("androidx.credentials:credentials:1.3.0")
