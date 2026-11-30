@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F6F4F0" />
+  <script>
+    // The reader's saved light/dark choice from the site, else the device's.
+    (function () {
+      var choice = "system";
+      try { choice = (JSON.parse(localStorage.getItem("sna.prefs.v1") || "{}").theme) || "system"; } catch (e) {}
+      var dark = choice === "dark" || (choice !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      if (dark) document.querySelector('meta[name="theme-color"]').setAttribute("content", "#151412");
+    })();
+  </script>
+  <title>Contact Us · Today in Spokane</title>
+  <meta name="description" content="How to contact Today in Spokane (website, iPhone app and Android app) and Tower Mountain Studios, who make it." />
+  <link rel="icon" type="image/svg+xml" href="/app-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F6F4F0; --fill: #EFECE6; --ink: #1C1A17; --body: #33302B; --secondary: #5E5952; --rule: #E4E0D8;
+      --serif: "Newsreader", Georgia, serif; --sans: "Public Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    }
+    :root[data-theme="dark"] { --paper: #151412; --fill: #24221F; --ink: #F2EFE9; --body: #D9D5CD; --secondary: #ABA499; --rule: #2A2724; }
+    html, body { margin: 0; background: var(--paper); }
+    body { font-family: var(--sans); color: var(--body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+    .back { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--secondary); text-decoration: none; }
+    .back:hover { color: var(--ink); }
+    h1 { font-family: var(--serif); font-weight: 600; font-size: 40px; line-height: 1.1; color: var(--ink); margin: 20px 0 24px; }
+    h2 { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+         border-top: 1px solid var(--rule); padding-top: 18px; margin: 36px 0 10px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--ink); }
+    b { color: var(--ink); font-weight: 600; }
+    .summary { background: var(--fill); border-radius: 12px; padding: 16px 20px; }
+    .summary p:last-child { margin-bottom: 0; }
+    .email { font-size: 20px; font-weight: 600; }
+  </style>
+  <script>
+    // Usage statistics for this page too (Google Analytics, the same property as the site), only on the live site.
+    if (/(^|\.)todayinspokane\.com$|^spokane-news-alerts\.(web\.app|firebaseapp\.com)$/.test(location.hostname)) {
+      var tag = document.createElement("script");
+      tag.async = true;
+      tag.src = "https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX";
+      document.head.appendChild(tag);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", "G-XXXXXXXXXX", { page_title: "Contact us" });
+    }
+  </script>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← Today in Spokane</a>
+  <h1>Contact Us</h1>
+
+  <div class="summary">
+    <p>Email us at</p>
+    <p class="email"><a href="mailto:hello@towermountainstudios.com">hello@towermountainstudios.com</a></p>
+    <p>We read every message and reply as soon as we can.</p>
+  </div>
+
+  <h2>What to write to us about</h2>
+  <ul>
+    <li><b>A mistake in a story.</b> You can also use Report error on the story itself.</li>
+    <li><b>A question or a problem</b> with the website, the iPhone app or the Android app.</li>
+    <li><b>Your account or your privacy.</b> See the <a href="/privacy">privacy policy</a>.</li>
+    <li><b>A news source</b> who wants a story changed or removed.</li>
+  </ul>
+
+  <h2>Who we are</h2>
+  <p>Today in Spokane is a local news-alert service for Spokane, Washington: the website at
+    <a href="https://todayinspokane.com">todayinspokane.com</a>, the Today in Spokane iPhone app and the Today in
+    Spokane Android app. It is made by Tower Mountain Studios.</p>
+  <p>We publish short summaries of what local news outlets and public agencies are reporting. Each story names its
+    source and links to the original.</p>
+</main>
+</body>
+</html>

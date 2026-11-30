@@ -1,0 +1,1120 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		017D9569225B6755E1821276 /* SiteAddressTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D684EC1D01A7F8520C7FAA5 /* SiteAddressTests.swift */; };
+		01A4F963EE180DC464A9F788 /* AccountDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 277ACD7E9F065998E2D3D6EA /* AccountDataTests.swift */; };
+		02633219F678BC871C36AC2E /* NotificationPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12E5D63EA46292865C50D4AE /* NotificationPrompt.swift */; };
+		03F99698511075171AA8350F /* EventsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81F72B7585E4BDFC47DDD45 /* EventsView.swift */; };
+		066319CD83BEB1AE675B1004 /* FinalScoresTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CE4CD5A2B8BD83100E9687E /* FinalScoresTests.swift */; };
+		073DBE1280B261B0EF813F35 /* RoadsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF132F002312696CFA142663 /* RoadsStore.swift */; };
+		08AAB102D0868BD76AE25C27 /* NearMeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCDCBB6109B626DF22D3D1B2 /* NearMeTests.swift */; };
+		08FFFA5DE7E724E213C369F4 /* SkySymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F2C8C201506D4137444DBE7 /* SkySymbol.swift */; };
+		0934A4532785420EE4D57FFC /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = DACD349E1B40762427D4558D /* FirebaseFirestore */; };
+		0B67C75F5A204FD1353C138E /* StoryActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E7C08F721C8640E804582F /* StoryActions.swift */; };
+		0BA1AE5767811D3CD262C516 /* NearMe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC1BA92C478ED3432AE18DC /* NearMe.swift */; };
+		0D4DD27C0E5D4AA75B1C1F43 /* ErrorReportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E82D6A84BB8A5F1923897BD /* ErrorReportTests.swift */; };
+		0DCCB421E0875B845F417759 /* GoogleSignInTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB8C304067C420E196FF29D /* GoogleSignInTests.swift */; };
+		0F7FB1A305FBF2034D6B5572 /* SignInSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1E84D3E062DCF6CC823011 /* SignInSheet.swift */; };
+		114302D554825FA3DBC49865 /* Conditions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66739D2D04BDE16BEA624FAF /* Conditions.swift */; };
+		1280E1FDF79D2F6FA01A10D0 /* SpokaneNewsAlertsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4525447D319B505EF2C61063 /* SpokaneNewsAlertsApp.swift */; };
+		16CE0EB4D8D7890F51EACE4B /* AlertCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6DDF7AA8E1B0183538160D8 /* AlertCategory.swift */; };
+		18A2C22561C98FEE4ADE3F17 /* TabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50B12D14269DFB7F8F9DAE91 /* TabBar.swift */; };
+		18F8BCE4F1D5E22B06959A0B /* SchoolLunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8193A411DC0AB28941CA0B48 /* SchoolLunch.swift */; };
+		1C58FB5CA0CCB19D24E2686D /* EntryIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1DFB5676222E58EF3EC1AC6 /* EntryIcon.swift */; };
+		1D54853862252D63890875D9 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F62C0B6D875150A2C6A07014 /* RootView.swift */; };
+		1E3CB4F5217BB213EB4F9D21 /* LocationReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21463AB3A67D33786A35C811 /* LocationReader.swift */; };
+		1F2F12B106914462AC12A6C4 /* GasPriceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11D183937588665182CDB877 /* GasPriceTests.swift */; };
+		22FECD00938F73F3E4687FD1 /* RoadsMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8B85F5C2027613C2F352 /* RoadsMap.swift */; };
+		23859C98CB7621C17EC3B8B5 /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41AC360EB8D20362900A5D14 /* SampleData.swift */; };
+		26B7A98D152BEA229C1A928A /* ClientInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6650A3D28CC8225658EA6422 /* ClientInfo.swift */; };
+		26CB81BB96814D754D46FF7B /* QuietHoursTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C0A8BDF46E203BC531F841 /* QuietHoursTests.swift */; };
+		2A36A743BE282A9C0BA845E9 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 275E71D02DB65F89E20521E2 /* Typography.swift */; };
+		333DFCA57B3123F2C7FAF33B /* AskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9525C20EC9B62A7AC2FE5F86 /* AskModel.swift */; };
+		34F29EE29202E8920E5F475B /* SummarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80C08B45183BFE40ECE82D37 /* SummarySheet.swift */; };
+		38AEA237C33FE8BE7FDBCDB1 /* RoadsAndScoresTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB484420AF3CAE07DAC9A32B /* RoadsAndScoresTests.swift */; };
+		3922BB377AF3C05621F52F53 /* AskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E33E62F30687C3F78AE28DFF /* AskView.swift */; };
+		3A31EF3AE7EE24841E53DF66 /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86911333B63F1C8B4D1E6BD1 /* AccountStore.swift */; };
+		3B757CE8310220E09AE27653 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D02A6F2E8687D2A7F5ACF8D /* NotificationService.swift */; };
+		3FBF6AE55104927C16A6BA86 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2540D29C137D5E4BD9BDBDD9 /* Appearance.swift */; };
+		424AC941A7F0E1EBB435013D /* LiveScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B35114218D43644E6992423 /* LiveScores.swift */; };
+		455E56DA1780372ACFB152D8 /* TrafficSlowdowns.swift in Sources */ = {isa = PBXBuildFile; fileRef = 269DEC6794F35B34C71A6796 /* TrafficSlowdowns.swift */; };
+		46DCA8F2E5C7D43C5ABBB5B3 /* SchoolTimelineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3220DB87DD83B8F5D095B8A /* SchoolTimelineTests.swift */; };
+		48DA08694327E39F699A9A1F /* NewsAlertTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D73CF4E443D3C70D5364B77 /* NewsAlertTests.swift */; };
+		494D50B2EAD9AA6F2164065F /* SavedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 064F5414A05E0219EF435C6B /* SavedView.swift */; };
+		4984B8C5FF6FD78796CF9207 /* PushManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADA96503292E706A0D5F37 /* PushManager.swift */; };
+		4C70402C85E4C27316E8F710 /* DayForecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73401A836B4503F6C8509407 /* DayForecast.swift */; };
+		4E327D3F6E14981499DD63FC /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5ED1B80E51BAD151F9A57B3E /* FirebaseAnalyticsCore */; };
+		562D7B044226A88AE9119889 /* TimelineRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6FF65556446339AC8333CA /* TimelineRow.swift */; };
+		569B6CD3E8EED2A76D2F9661 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 360AF7DEFCDF24A358AC4264 /* AppDelegate.swift */; };
+		588251C3B84BD5696B042D25 /* TabBarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23EC4E4BD6A5461BA9AF89AC /* TabBarTests.swift */; };
+		5AFD2DC0C8F77F913B13E856 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BAE41D1F5D783CA7B6DEC54 /* SettingsView.swift */; };
+		5B06C741CF5F4AF73FB8C4A8 /* Scoreboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DD53212D6736E0E23F41313 /* Scoreboard.swift */; };
+		5E360D5145436E27248E5D0F /* ConditionsLinksTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C2B3B6D8629AB1A36A21BD /* ConditionsLinksTests.swift */; };
+		63C0EFA04F11325873A21617 /* RoadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11CC0D8E26D4D494C0039850 /* RoadsView.swift */; };
+		6B8826E6FF187604FE673197 /* NotificationPromptTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7855BA328DCCC36AE5B2C73A /* NotificationPromptTests.swift */; };
+		6CD923CC5AC3AD8D13BE1477 /* SavedStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 408FC3A962EE9A975416B03C /* SavedStoreTests.swift */; };
+		6CEEA5BEA8B187055EBC3742 /* SchoolPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 653CDC9CD25DD66F3CF4F9FD /* SchoolPickerSheet.swift */; };
+		6D8A3FD8908618F7FD624346 /* NearMeMapPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 602B800D71A8E2641C7DA7FA /* NearMeMapPicker.swift */; };
+		6DAFD2226486152D27105351 /* ErrorReports.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F336C8D42DACD7C2E7119B /* ErrorReports.swift */; };
+		708F5292D9C98F8BBE13531E /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = F51AD2D4A6ED6702E3257E3F /* FirebaseAILogic */; };
+		71BC1DA92C1CD7D5388E1A9B /* SkyIconTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E359C9E2FAEEA947429200F6 /* SkyIconTests.swift */; };
+		740BDC2702E8E560A1A0F5F2 /* RoadAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796133FE4355A1E2E836C0EA /* RoadAlert.swift */; };
+		76372B9054AE2915D08F9618 /* AlertPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71B7293EE62B34B811A103A8 /* AlertPreferences.swift */; };
+		7644DDEC994C9099067D71C1 /* Backend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90623715346F16966A0533A9 /* Backend.swift */; };
+		76BDAEF683B0CDC4A3649DDF /* FinalScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4668280105B3CCF1C78D3B9B /* FinalScores.swift */; };
+		7A218148829D0DDCA7BD6B42 /* NotificationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3331FD40FC30A57E382FAA /* NotificationSettings.swift */; };
+		7C768604F71110BEC41F4CBA /* EventsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60D189C77B83216891C2E89D /* EventsStore.swift */; };
+		83B9F82670C5A4683144A8D7 /* StoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02AC62DE16A4FA2B97561B19 /* StoryDetailView.swift */; };
+		8725119E1119B46215029A55 /* ReportErrorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8976A1C8C6EDF89FA94CAE22 /* ReportErrorSheet.swift */; };
+		88E73F21E964C952466015A3 /* PrefsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 563E91EA1E6B3224CED141BC /* PrefsStore.swift */; };
+		899997FF02F7BAE58C8FBBD6 /* ForecastDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA48FA203A25C13B34A10CF5 /* ForecastDetailView.swift */; };
+		89F473A7C0EB703A56CA7347 /* DisplayPrefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAEFE7A772196BBED779D8F7 /* DisplayPrefs.swift */; };
+		8F0336A6ACA90DEB3CD6D3B1 /* SchoolCalendars.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2491A3E8516CB8784EFE3F /* SchoolCalendars.swift */; };
+		93CABA313CB1DB7F600A304C /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 556948745A3AE8ED0E1F3245 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		95FE82AE2D0D041883DDD8AB /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = B8681E1471E3706DC0488A6C /* FirebaseMessaging */; };
+		99DFAA68D83C861518616BDB /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA7928C831B381279168997 /* AppRouter.swift */; };
+		9C23F9A22E8BB25E7D15C18C /* WeatherServiceAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 705C9BCF11115E0ACB700FC0 /* WeatherServiceAlerts.swift */; };
+		A01E81B30F3A8605BA83D31F /* LocalEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD21AF140C12569819B20E6F /* LocalEvent.swift */; };
+		A376D2728351B081355C6D82 /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = 6B69124043E01C4F9F5BF504 /* Fonts */; };
+		A3F32F5D6427AAEB03637631 /* ScoresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49632FB0875E798E0C9C48F6 /* ScoresView.swift */; };
+		A49EBD05C802FDF0429538D2 /* ScoresStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E9F2C26DB3C2551AFFBD7F /* ScoresStore.swift */; };
+		A75541E9E0759AF22659FF0B /* ReportsAndSchoolsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F7D97C2E4996D28674A1B92 /* ReportsAndSchoolsTests.swift */; };
+		ADEB311D9FD6475BF9383BBA /* EventsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E7E81AE24330451D9DCDEE /* EventsTests.swift */; };
+		B8E1B08CE08E07125F64FE4D /* NewsAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD79E1AA043DF3122300AF47 /* NewsAlert.swift */; };
+		BA5393F25295060B425B2F30 /* SiteUpdatesNov13Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901943C59C7CB1A5BFADCDB4 /* SiteUpdatesNov13Tests.swift */; };
+		BC44BC3A7EB2894D32B5B517 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = CCE681930A7ACFEFBFBA0AEF /* FirebaseAuth */; };
+		BE595679886D3E6F3839B657 /* FilterChips.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2E3506C8F73767C38781206 /* FilterChips.swift */; };
+		C1F6C86970F12D905E766516 /* AlertsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D842190966BAF39027A818B0 /* AlertsStore.swift */; };
+		C42EABF6B2D364C92E6BE34C /* TimelineFeedTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54EE29030C3578F255CE5881 /* TimelineFeedTests.swift */; };
+		C7078411D98B00EBEBB7C92B /* NowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7649AE55C2AC7CBC66394E /* NowView.swift */; };
+		C7F355069CD74ADFB5647CF7 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = EE3A83892088C8A9BD3C817C /* GoogleSignIn */; };
+		CC688608EA891676D3ED3508 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BC515CF7F0D811CA71C76A4 /* Palette.swift */; };
+		CE2CB95EEBF959EF9F96AC60 /* StreetLineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60C5A1CE4885FF6B0BF6984E /* StreetLineTests.swift */; };
+		CF8F542E0FFC5A3F5BD30177 /* StreetLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30414C97C4757838302B40F /* StreetLine.swift */; };
+		CFC5153B6ACC615AF9D1A777 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5E574E98FD2C9613F4E330E3 /* PrivacyInfo.xcprivacy */; };
+		D44A02BF17569E7F09B992E5 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = CDD9536820C80FC4DB2919B6 /* FirebaseFunctions */; };
+		D58D63E5BD967C070764DD7F /* AskTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF76BC56DC413A610A44867 /* AskTests.swift */; };
+		D666A6B163CC31F8939114AF /* ReaderAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06882B571A7A20933CDD33BC /* ReaderAnalytics.swift */; };
+		D6AA5BDD44F552851C741148 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 301EFEC454F8C705704EC38C /* Assets.xcassets */; };
+		D7717699D6A5F703137558CE /* EventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E065F14A300EC6EA112D569 /* EventDetailView.swift */; };
+		DEFE84F1DF30D6AEFED9E263 /* ScreenChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1470E9D56BD1FDB5F8396485 /* ScreenChrome.swift */; };
+		E01292B44DB33C71D534D2F2 /* ScannerReports.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9556C662763458FF25A8B5E8 /* ScannerReports.swift */; };
+		E4FFDE19AA6E2BC72C8739E4 /* AskPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16B0682273F4182862D570EA /* AskPlan.swift */; };
+		E88054D8631CA5445866EF3F /* RoadPushTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E88A2DF818FAB84F87D93B /* RoadPushTests.swift */; };
+		E8A61A910101EB485BE01046 /* SpokaneTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB292300700153C2575B8FF1 /* SpokaneTime.swift */; };
+		EA1B7A2C85DB55A9D69859CD /* PushTopicsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDC11165792C327770D41E /* PushTopicsTests.swift */; };
+		EA438BF57D6D21D73B9DEE65 /* TimelineFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0E07EC8E3BA8DB5EBBD729 /* TimelineFeed.swift */; };
+		EA78D70A82CBF65DB090F4A4 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 53091CB8108BD68CEFF67B81 /* AppIcon.icon */; };
+		EC64FE5D0772D6B44F5C216B /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 39C71BC6208FD922ACBFEB1F /* GoogleService-Info.plist */; };
+		ED6A9A4B9C183DF01E5FDF38 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = C786DBD6B7CF1053EFB0DCC4 /* FirebaseCore */; };
+		EF68DF3DB5AE29DB200EC271 /* NotificationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3331FD40FC30A57E382FAA /* NotificationSettings.swift */; };
+		F08D498923CD8452B3CB7E81 /* SkyIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D95AD3390CB55D5E27D89C /* SkyIcon.swift */; };
+		F0ED574E90C9220EFD215BCF /* BrowseState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A83E9C484E2F94735A36B8 /* BrowseState.swift */; };
+		F3BAEE4E6D30945B09AB0C7C /* BrowseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97669D0E142342036991F8F5 /* BrowseTests.swift */; };
+		F5306896CA8A062E3F2A5A10 /* SchoolsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D826AB97A0156DD9445BE401 /* SchoolsStore.swift */; };
+		F8BA6DC21BEDCB59E479CE7D /* SavedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C2885B53B561D98D28F45A /* SavedStore.swift */; };
+		FE100C69CFF570A66137A5BF /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 3F6B9BD969C26C8C2159DC56 /* FirebaseAppCheck */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0D63F44475F476DAC81A1143 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89D39ED69452102344B5C1BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AFF54AC78C51F11490D05E65;
+			remoteInfo = SpokaneNewsAlerts;
+		};
+		C6A4A3651C3CB6DCEE87FE19 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89D39ED69452102344B5C1BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 60B7DE1AF40BE3A70FB245EC;
+			remoteInfo = NotificationService;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		31DB07E5707836AFEA6E29CF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				93CABA313CB1DB7F600A304C /* NotificationService.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02AC62DE16A4FA2B97561B19 /* StoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryDetailView.swift; sourceTree = "<group>"; };
+		064F5414A05E0219EF435C6B /* SavedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedView.swift; sourceTree = "<group>"; };
+		06882B571A7A20933CDD33BC /* ReaderAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderAnalytics.swift; sourceTree = "<group>"; };
+		0CE4CD5A2B8BD83100E9687E /* FinalScoresTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinalScoresTests.swift; sourceTree = "<group>"; };
+		0E065F14A300EC6EA112D569 /* EventDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailView.swift; sourceTree = "<group>"; };
+		113283263F4CAD3539090E22 /* SpokaneNewsAlerts.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SpokaneNewsAlerts.entitlements; sourceTree = "<group>"; };
+		11CC0D8E26D4D494C0039850 /* RoadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadsView.swift; sourceTree = "<group>"; };
+		11D183937588665182CDB877 /* GasPriceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GasPriceTests.swift; sourceTree = "<group>"; };
+		12E5D63EA46292865C50D4AE /* NotificationPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPrompt.swift; sourceTree = "<group>"; };
+		1470E9D56BD1FDB5F8396485 /* ScreenChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenChrome.swift; sourceTree = "<group>"; };
+		14C2B3B6D8629AB1A36A21BD /* ConditionsLinksTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConditionsLinksTests.swift; sourceTree = "<group>"; };
+		16B0682273F4182862D570EA /* AskPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskPlan.swift; sourceTree = "<group>"; };
+		1B35114218D43644E6992423 /* LiveScores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveScores.swift; sourceTree = "<group>"; };
+		1BC515CF7F0D811CA71C76A4 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		1F2C8C201506D4137444DBE7 /* SkySymbol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkySymbol.swift; sourceTree = "<group>"; };
+		21463AB3A67D33786A35C811 /* LocationReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationReader.swift; sourceTree = "<group>"; };
+		23EC4E4BD6A5461BA9AF89AC /* TabBarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarTests.swift; sourceTree = "<group>"; };
+		2540D29C137D5E4BD9BDBDD9 /* Appearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>"; };
+		269DEC6794F35B34C71A6796 /* TrafficSlowdowns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrafficSlowdowns.swift; sourceTree = "<group>"; };
+		275E71D02DB65F89E20521E2 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		277ACD7E9F065998E2D3D6EA /* AccountDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDataTests.swift; sourceTree = "<group>"; };
+		2C2491A3E8516CB8784EFE3F /* SchoolCalendars.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolCalendars.swift; sourceTree = "<group>"; };
+		2D02A6F2E8687D2A7F5ACF8D /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		2DB8C304067C420E196FF29D /* GoogleSignInTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleSignInTests.swift; sourceTree = "<group>"; };
+		301EFEC454F8C705704EC38C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		360AF7DEFCDF24A358AC4264 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		39C71BC6208FD922ACBFEB1F /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		3D684EC1D01A7F8520C7FAA5 /* SiteAddressTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteAddressTests.swift; sourceTree = "<group>"; };
+		3DC1BA92C478ED3432AE18DC /* NearMe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearMe.swift; sourceTree = "<group>"; };
+		408FC3A962EE9A975416B03C /* SavedStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedStoreTests.swift; sourceTree = "<group>"; };
+		40E88A2DF818FAB84F87D93B /* RoadPushTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadPushTests.swift; sourceTree = "<group>"; };
+		41AC360EB8D20362900A5D14 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		4525447D319B505EF2C61063 /* SpokaneNewsAlertsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpokaneNewsAlertsApp.swift; sourceTree = "<group>"; };
+		4668280105B3CCF1C78D3B9B /* FinalScores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinalScores.swift; sourceTree = "<group>"; };
+		48C0A8BDF46E203BC531F841 /* QuietHoursTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietHoursTests.swift; sourceTree = "<group>"; };
+		49632FB0875E798E0C9C48F6 /* ScoresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoresView.swift; sourceTree = "<group>"; };
+		4F7D97C2E4996D28674A1B92 /* ReportsAndSchoolsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsAndSchoolsTests.swift; sourceTree = "<group>"; };
+		50B12D14269DFB7F8F9DAE91 /* TabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBar.swift; sourceTree = "<group>"; };
+		53091CB8108BD68CEFF67B81 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		54EE29030C3578F255CE5881 /* TimelineFeedTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineFeedTests.swift; sourceTree = "<group>"; };
+		556948745A3AE8ED0E1F3245 /* NotificationService.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		563E91EA1E6B3224CED141BC /* PrefsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrefsStore.swift; sourceTree = "<group>"; };
+		5DD53212D6736E0E23F41313 /* Scoreboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scoreboard.swift; sourceTree = "<group>"; };
+		5E574E98FD2C9613F4E330E3 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		5E82D6A84BB8A5F1923897BD /* ErrorReportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorReportTests.swift; sourceTree = "<group>"; };
+		5FF76BC56DC413A610A44867 /* AskTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskTests.swift; sourceTree = "<group>"; };
+		602B800D71A8E2641C7DA7FA /* NearMeMapPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearMeMapPicker.swift; sourceTree = "<group>"; };
+		60C5A1CE4885FF6B0BF6984E /* StreetLineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreetLineTests.swift; sourceTree = "<group>"; };
+		60D189C77B83216891C2E89D /* EventsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsStore.swift; sourceTree = "<group>"; };
+		63C2885B53B561D98D28F45A /* SavedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedStore.swift; sourceTree = "<group>"; };
+		653CDC9CD25DD66F3CF4F9FD /* SchoolPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolPickerSheet.swift; sourceTree = "<group>"; };
+		6650A3D28CC8225658EA6422 /* ClientInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientInfo.swift; sourceTree = "<group>"; };
+		66739D2D04BDE16BEA624FAF /* Conditions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conditions.swift; sourceTree = "<group>"; };
+		6B69124043E01C4F9F5BF504 /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fonts; path = SpokaneNewsAlerts/Resources/Fonts; sourceTree = SOURCE_ROOT; };
+		6CA7928C831B381279168997 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		6D73CF4E443D3C70D5364B77 /* NewsAlertTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsAlertTests.swift; sourceTree = "<group>"; };
+		705C9BCF11115E0ACB700FC0 /* WeatherServiceAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherServiceAlerts.swift; sourceTree = "<group>"; };
+		71B7293EE62B34B811A103A8 /* AlertPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertPreferences.swift; sourceTree = "<group>"; };
+		73401A836B4503F6C8509407 /* DayForecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayForecast.swift; sourceTree = "<group>"; };
+		77A5E4D556C51046A474A790 /* SpokaneNewsAlerts.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SpokaneNewsAlerts.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7855BA328DCCC36AE5B2C73A /* NotificationPromptTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPromptTests.swift; sourceTree = "<group>"; };
+		796133FE4355A1E2E836C0EA /* RoadAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadAlert.swift; sourceTree = "<group>"; };
+		80C08B45183BFE40ECE82D37 /* SummarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummarySheet.swift; sourceTree = "<group>"; };
+		8193A411DC0AB28941CA0B48 /* SchoolLunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolLunch.swift; sourceTree = "<group>"; };
+		86911333B63F1C8B4D1E6BD1 /* AccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountStore.swift; sourceTree = "<group>"; };
+		8976A1C8C6EDF89FA94CAE22 /* ReportErrorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportErrorSheet.swift; sourceTree = "<group>"; };
+		901943C59C7CB1A5BFADCDB4 /* SiteUpdatesNov13Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteUpdatesNov13Tests.swift; sourceTree = "<group>"; };
+		90623715346F16966A0533A9 /* Backend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backend.swift; sourceTree = "<group>"; };
+		91D95AD3390CB55D5E27D89C /* SkyIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyIcon.swift; sourceTree = "<group>"; };
+		9525C20EC9B62A7AC2FE5F86 /* AskModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskModel.swift; sourceTree = "<group>"; };
+		9556C662763458FF25A8B5E8 /* ScannerReports.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerReports.swift; sourceTree = "<group>"; };
+		97669D0E142342036991F8F5 /* BrowseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseTests.swift; sourceTree = "<group>"; };
+		9BAE41D1F5D783CA7B6DEC54 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9BEDC11165792C327770D41E /* PushTopicsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushTopicsTests.swift; sourceTree = "<group>"; };
+		9E6FF65556446339AC8333CA /* TimelineRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineRow.swift; sourceTree = "<group>"; };
+		A91838F074C68D1BD15A1C6E /* NotificationService.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NotificationService.entitlements; sourceTree = "<group>"; };
+		AB292300700153C2575B8FF1 /* SpokaneTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpokaneTime.swift; sourceTree = "<group>"; };
+		AB3331FD40FC30A57E382FAA /* NotificationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettings.swift; sourceTree = "<group>"; };
+		B4A3E89C63F0D48ACCF2C10B /* SpokaneNewsAlertsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpokaneNewsAlertsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8F336C8D42DACD7C2E7119B /* ErrorReports.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorReports.swift; sourceTree = "<group>"; };
+		BB1E84D3E062DCF6CC823011 /* SignInSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInSheet.swift; sourceTree = "<group>"; };
+		BC42AB908B850BFE8AD4A8D1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BD21AF140C12569819B20E6F /* LocalEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalEvent.swift; sourceTree = "<group>"; };
+		BD79E1AA043DF3122300AF47 /* NewsAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsAlert.swift; sourceTree = "<group>"; };
+		C1E7C08F721C8640E804582F /* StoryActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryActions.swift; sourceTree = "<group>"; };
+		C1E9F2C26DB3C2551AFFBD7F /* ScoresStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoresStore.swift; sourceTree = "<group>"; };
+		C2E3506C8F73767C38781206 /* FilterChips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChips.swift; sourceTree = "<group>"; };
+		C30414C97C4757838302B40F /* StreetLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreetLine.swift; sourceTree = "<group>"; };
+		C7A83E9C484E2F94735A36B8 /* BrowseState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseState.swift; sourceTree = "<group>"; };
+		CA48FA203A25C13B34A10CF5 /* ForecastDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastDetailView.swift; sourceTree = "<group>"; };
+		CB484420AF3CAE07DAC9A32B /* RoadsAndScoresTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadsAndScoresTests.swift; sourceTree = "<group>"; };
+		D3220DB87DD83B8F5D095B8A /* SchoolTimelineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolTimelineTests.swift; sourceTree = "<group>"; };
+		D81F72B7585E4BDFC47DDD45 /* EventsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsView.swift; sourceTree = "<group>"; };
+		D826AB97A0156DD9445BE401 /* SchoolsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolsStore.swift; sourceTree = "<group>"; };
+		D842190966BAF39027A818B0 /* AlertsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsStore.swift; sourceTree = "<group>"; };
+		DCDCBB6109B626DF22D3D1B2 /* NearMeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearMeTests.swift; sourceTree = "<group>"; };
+		E1DFB5676222E58EF3EC1AC6 /* EntryIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryIcon.swift; sourceTree = "<group>"; };
+		E33E62F30687C3F78AE28DFF /* AskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskView.swift; sourceTree = "<group>"; };
+		E359C9E2FAEEA947429200F6 /* SkyIconTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyIconTests.swift; sourceTree = "<group>"; };
+		E4CF1FF77884592C66C02942 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E4E7E81AE24330451D9DCDEE /* EventsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsTests.swift; sourceTree = "<group>"; };
+		E6DDF7AA8E1B0183538160D8 /* AlertCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertCategory.swift; sourceTree = "<group>"; };
+		ECEE8B85F5C2027613C2F352 /* RoadsMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadsMap.swift; sourceTree = "<group>"; };
+		EE0E07EC8E3BA8DB5EBBD729 /* TimelineFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineFeed.swift; sourceTree = "<group>"; };
+		F62C0B6D875150A2C6A07014 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F6ADA96503292E706A0D5F37 /* PushManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushManager.swift; sourceTree = "<group>"; };
+		FA7649AE55C2AC7CBC66394E /* NowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowView.swift; sourceTree = "<group>"; };
+		FAEFE7A772196BBED779D8F7 /* DisplayPrefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayPrefs.swift; sourceTree = "<group>"; };
+		FF132F002312696CFA142663 /* RoadsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadsStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4A05819A070F4C29CAB1AFB8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED6A9A4B9C183DF01E5FDF38 /* FirebaseCore in Frameworks */,
+				0934A4532785420EE4D57FFC /* FirebaseFirestore in Frameworks */,
+				95FE82AE2D0D041883DDD8AB /* FirebaseMessaging in Frameworks */,
+				BC44BC3A7EB2894D32B5B517 /* FirebaseAuth in Frameworks */,
+				D44A02BF17569E7F09B992E5 /* FirebaseFunctions in Frameworks */,
+				4E327D3F6E14981499DD63FC /* FirebaseAnalyticsCore in Frameworks */,
+				708F5292D9C98F8BBE13531E /* FirebaseAILogic in Frameworks */,
+				FE100C69CFF570A66137A5BF /* FirebaseAppCheck in Frameworks */,
+				C7F355069CD74ADFB5647CF7 /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2DCE2F1311BF2C35C3C1BC21 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7966D3BD735B46E96AC39797 /* Components */,
+				E33E62F30687C3F78AE28DFF /* AskView.swift */,
+				0E065F14A300EC6EA112D569 /* EventDetailView.swift */,
+				D81F72B7585E4BDFC47DDD45 /* EventsView.swift */,
+				CA48FA203A25C13B34A10CF5 /* ForecastDetailView.swift */,
+				602B800D71A8E2641C7DA7FA /* NearMeMapPicker.swift */,
+				FA7649AE55C2AC7CBC66394E /* NowView.swift */,
+				8976A1C8C6EDF89FA94CAE22 /* ReportErrorSheet.swift */,
+				ECEE8B85F5C2027613C2F352 /* RoadsMap.swift */,
+				11CC0D8E26D4D494C0039850 /* RoadsView.swift */,
+				F62C0B6D875150A2C6A07014 /* RootView.swift */,
+				064F5414A05E0219EF435C6B /* SavedView.swift */,
+				653CDC9CD25DD66F3CF4F9FD /* SchoolPickerSheet.swift */,
+				49632FB0875E798E0C9C48F6 /* ScoresView.swift */,
+				9BAE41D1F5D783CA7B6DEC54 /* SettingsView.swift */,
+				BB1E84D3E062DCF6CC823011 /* SignInSheet.swift */,
+				02AC62DE16A4FA2B97561B19 /* StoryDetailView.swift */,
+				80C08B45183BFE40ECE82D37 /* SummarySheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2FE0B7B9496E8E20C704F2E8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				53091CB8108BD68CEFF67B81 /* AppIcon.icon */,
+				301EFEC454F8C705704EC38C /* Assets.xcassets */,
+				6B69124043E01C4F9F5BF504 /* Fonts */,
+				39C71BC6208FD922ACBFEB1F /* GoogleService-Info.plist */,
+				5E574E98FD2C9613F4E330E3 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3832FF5C0EB9176BF6BB0172 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				71B7293EE62B34B811A103A8 /* AlertPreferences.swift */,
+				C7A83E9C484E2F94735A36B8 /* BrowseState.swift */,
+				EE0E07EC8E3BA8DB5EBBD729 /* TimelineFeed.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		4D1B5C903F52F6455678EE51 /* SpokaneNewsAlerts */ = {
+			isa = PBXGroup;
+			children = (
+				D09DAE2C72970FE897A1E64F /* App */,
+				E65A73640BA99820D007F5DA /* Backend */,
+				DF88DB20CEE41219C5FFA8FF /* Design */,
+				A8DE1CF2F04DD09586C1D7ED /* Models */,
+				2FE0B7B9496E8E20C704F2E8 /* Resources */,
+				9CBCE7EF536AD6B5C9E3AD68 /* Shared */,
+				3832FF5C0EB9176BF6BB0172 /* State */,
+				2DCE2F1311BF2C35C3C1BC21 /* Views */,
+				BC42AB908B850BFE8AD4A8D1 /* Info.plist */,
+				113283263F4CAD3539090E22 /* SpokaneNewsAlerts.entitlements */,
+			);
+			path = SpokaneNewsAlerts;
+			sourceTree = "<group>";
+		};
+		561E469892EEB133182A8A33 /* NotificationService */ = {
+			isa = PBXGroup;
+			children = (
+				E4CF1FF77884592C66C02942 /* Info.plist */,
+				A91838F074C68D1BD15A1C6E /* NotificationService.entitlements */,
+				2D02A6F2E8687D2A7F5ACF8D /* NotificationService.swift */,
+			);
+			path = NotificationService;
+			sourceTree = "<group>";
+		};
+		6FAB4E2E983FD22C53E771BB = {
+			isa = PBXGroup;
+			children = (
+				561E469892EEB133182A8A33 /* NotificationService */,
+				4D1B5C903F52F6455678EE51 /* SpokaneNewsAlerts */,
+				78A3323640C67DC769BEA8CA /* SpokaneNewsAlertsTests */,
+				F6C0D8B514478D0F38E5734B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		78A3323640C67DC769BEA8CA /* SpokaneNewsAlertsTests */ = {
+			isa = PBXGroup;
+			children = (
+				277ACD7E9F065998E2D3D6EA /* AccountDataTests.swift */,
+				5FF76BC56DC413A610A44867 /* AskTests.swift */,
+				97669D0E142342036991F8F5 /* BrowseTests.swift */,
+				14C2B3B6D8629AB1A36A21BD /* ConditionsLinksTests.swift */,
+				5E82D6A84BB8A5F1923897BD /* ErrorReportTests.swift */,
+				E4E7E81AE24330451D9DCDEE /* EventsTests.swift */,
+				0CE4CD5A2B8BD83100E9687E /* FinalScoresTests.swift */,
+				11D183937588665182CDB877 /* GasPriceTests.swift */,
+				2DB8C304067C420E196FF29D /* GoogleSignInTests.swift */,
+				DCDCBB6109B626DF22D3D1B2 /* NearMeTests.swift */,
+				6D73CF4E443D3C70D5364B77 /* NewsAlertTests.swift */,
+				7855BA328DCCC36AE5B2C73A /* NotificationPromptTests.swift */,
+				9BEDC11165792C327770D41E /* PushTopicsTests.swift */,
+				48C0A8BDF46E203BC531F841 /* QuietHoursTests.swift */,
+				4F7D97C2E4996D28674A1B92 /* ReportsAndSchoolsTests.swift */,
+				40E88A2DF818FAB84F87D93B /* RoadPushTests.swift */,
+				CB484420AF3CAE07DAC9A32B /* RoadsAndScoresTests.swift */,
+				408FC3A962EE9A975416B03C /* SavedStoreTests.swift */,
+				D3220DB87DD83B8F5D095B8A /* SchoolTimelineTests.swift */,
+				3D684EC1D01A7F8520C7FAA5 /* SiteAddressTests.swift */,
+				901943C59C7CB1A5BFADCDB4 /* SiteUpdatesNov13Tests.swift */,
+				E359C9E2FAEEA947429200F6 /* SkyIconTests.swift */,
+				60C5A1CE4885FF6B0BF6984E /* StreetLineTests.swift */,
+				23EC4E4BD6A5461BA9AF89AC /* TabBarTests.swift */,
+				54EE29030C3578F255CE5881 /* TimelineFeedTests.swift */,
+			);
+			path = SpokaneNewsAlertsTests;
+			sourceTree = "<group>";
+		};
+		7966D3BD735B46E96AC39797 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C2E3506C8F73767C38781206 /* FilterChips.swift */,
+				12E5D63EA46292865C50D4AE /* NotificationPrompt.swift */,
+				1470E9D56BD1FDB5F8396485 /* ScreenChrome.swift */,
+				1F2C8C201506D4137444DBE7 /* SkySymbol.swift */,
+				C1E7C08F721C8640E804582F /* StoryActions.swift */,
+				50B12D14269DFB7F8F9DAE91 /* TabBar.swift */,
+				9E6FF65556446339AC8333CA /* TimelineRow.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9CBCE7EF536AD6B5C9E3AD68 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AB3331FD40FC30A57E382FAA /* NotificationSettings.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A8DE1CF2F04DD09586C1D7ED /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E6DDF7AA8E1B0183538160D8 /* AlertCategory.swift */,
+				16B0682273F4182862D570EA /* AskPlan.swift */,
+				66739D2D04BDE16BEA624FAF /* Conditions.swift */,
+				73401A836B4503F6C8509407 /* DayForecast.swift */,
+				FAEFE7A772196BBED779D8F7 /* DisplayPrefs.swift */,
+				E1DFB5676222E58EF3EC1AC6 /* EntryIcon.swift */,
+				4668280105B3CCF1C78D3B9B /* FinalScores.swift */,
+				1B35114218D43644E6992423 /* LiveScores.swift */,
+				BD21AF140C12569819B20E6F /* LocalEvent.swift */,
+				3DC1BA92C478ED3432AE18DC /* NearMe.swift */,
+				BD79E1AA043DF3122300AF47 /* NewsAlert.swift */,
+				796133FE4355A1E2E836C0EA /* RoadAlert.swift */,
+				41AC360EB8D20362900A5D14 /* SampleData.swift */,
+				9556C662763458FF25A8B5E8 /* ScannerReports.swift */,
+				2C2491A3E8516CB8784EFE3F /* SchoolCalendars.swift */,
+				8193A411DC0AB28941CA0B48 /* SchoolLunch.swift */,
+				5DD53212D6736E0E23F41313 /* Scoreboard.swift */,
+				91D95AD3390CB55D5E27D89C /* SkyIcon.swift */,
+				AB292300700153C2575B8FF1 /* SpokaneTime.swift */,
+				C30414C97C4757838302B40F /* StreetLine.swift */,
+				269DEC6794F35B34C71A6796 /* TrafficSlowdowns.swift */,
+				705C9BCF11115E0ACB700FC0 /* WeatherServiceAlerts.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D09DAE2C72970FE897A1E64F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				360AF7DEFCDF24A358AC4264 /* AppDelegate.swift */,
+				6CA7928C831B381279168997 /* AppRouter.swift */,
+				4525447D319B505EF2C61063 /* SpokaneNewsAlertsApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DF88DB20CEE41219C5FFA8FF /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				2540D29C137D5E4BD9BDBDD9 /* Appearance.swift */,
+				1BC515CF7F0D811CA71C76A4 /* Palette.swift */,
+				275E71D02DB65F89E20521E2 /* Typography.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		E65A73640BA99820D007F5DA /* Backend */ = {
+			isa = PBXGroup;
+			children = (
+				86911333B63F1C8B4D1E6BD1 /* AccountStore.swift */,
+				D842190966BAF39027A818B0 /* AlertsStore.swift */,
+				9525C20EC9B62A7AC2FE5F86 /* AskModel.swift */,
+				90623715346F16966A0533A9 /* Backend.swift */,
+				6650A3D28CC8225658EA6422 /* ClientInfo.swift */,
+				B8F336C8D42DACD7C2E7119B /* ErrorReports.swift */,
+				60D189C77B83216891C2E89D /* EventsStore.swift */,
+				21463AB3A67D33786A35C811 /* LocationReader.swift */,
+				563E91EA1E6B3224CED141BC /* PrefsStore.swift */,
+				F6ADA96503292E706A0D5F37 /* PushManager.swift */,
+				06882B571A7A20933CDD33BC /* ReaderAnalytics.swift */,
+				FF132F002312696CFA142663 /* RoadsStore.swift */,
+				63C2885B53B561D98D28F45A /* SavedStore.swift */,
+				D826AB97A0156DD9445BE401 /* SchoolsStore.swift */,
+				C1E9F2C26DB3C2551AFFBD7F /* ScoresStore.swift */,
+			);
+			path = Backend;
+			sourceTree = "<group>";
+		};
+		F6C0D8B514478D0F38E5734B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				556948745A3AE8ED0E1F3245 /* NotificationService.appex */,
+				77A5E4D556C51046A474A790 /* SpokaneNewsAlerts.app */,
+				B4A3E89C63F0D48ACCF2C10B /* SpokaneNewsAlertsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1647E305658EB4D5079773F7 /* SpokaneNewsAlertsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4051C2837D3ABF19BACEC8E5 /* Build configuration list for PBXNativeTarget "SpokaneNewsAlertsTests" */;
+			buildPhases = (
+				46AE2DA3ACDA6D699D3FFD23 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1D9A39943613B2B1B463FEA7 /* PBXTargetDependency */,
+			);
+			name = SpokaneNewsAlertsTests;
+			packageProductDependencies = (
+			);
+			productName = SpokaneNewsAlertsTests;
+			productReference = B4A3E89C63F0D48ACCF2C10B /* SpokaneNewsAlertsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		60B7DE1AF40BE3A70FB245EC /* NotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6351D9EC9223072F7DFCC58F /* Build configuration list for PBXNativeTarget "NotificationService" */;
+			buildPhases = (
+				04F6EFF3840C95E5A42400E6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NotificationService;
+			packageProductDependencies = (
+			);
+			productName = NotificationService;
+			productReference = 556948745A3AE8ED0E1F3245 /* NotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AFF54AC78C51F11490D05E65 /* SpokaneNewsAlerts */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5B1644F439F69B0EA938731 /* Build configuration list for PBXNativeTarget "SpokaneNewsAlerts" */;
+			buildPhases = (
+				BE5C7E972F29DBB2F759812C /* Sources */,
+				F69BC8EB3D5415523876A29B /* Resources */,
+				4A05819A070F4C29CAB1AFB8 /* Frameworks */,
+				31DB07E5707836AFEA6E29CF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				67C4CC7EAEF96889FA548BEC /* PBXTargetDependency */,
+			);
+			name = SpokaneNewsAlerts;
+			packageProductDependencies = (
+				C786DBD6B7CF1053EFB0DCC4 /* FirebaseCore */,
+				DACD349E1B40762427D4558D /* FirebaseFirestore */,
+				B8681E1471E3706DC0488A6C /* FirebaseMessaging */,
+				CCE681930A7ACFEFBFBA0AEF /* FirebaseAuth */,
+				CDD9536820C80FC4DB2919B6 /* FirebaseFunctions */,
+				5ED1B80E51BAD151F9A57B3E /* FirebaseAnalyticsCore */,
+				F51AD2D4A6ED6702E3257E3F /* FirebaseAILogic */,
+				3F6B9BD969C26C8C2159DC56 /* FirebaseAppCheck */,
+				EE3A83892088C8A9BD3C817C /* GoogleSignIn */,
+			);
+			productName = SpokaneNewsAlerts;
+			productReference = 77A5E4D556C51046A474A790 /* SpokaneNewsAlerts.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89D39ED69452102344B5C1BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1647E305658EB4D5079773F7 = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+						ProvisioningStyle = Automatic;
+					};
+					60B7DE1AF40BE3A70FB245EC = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+						ProvisioningStyle = Automatic;
+					};
+					AFF54AC78C51F11490D05E65 = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8C5B27C4E0411A1A1F5B1AD1 /* Build configuration list for PBXProject "SpokaneNewsAlerts" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6FAB4E2E983FD22C53E771BB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				40F2EAE37A22009B8FCEAC4A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F6C0D8B514478D0F38E5734B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AFF54AC78C51F11490D05E65 /* SpokaneNewsAlerts */,
+				60B7DE1AF40BE3A70FB245EC /* NotificationService */,
+				1647E305658EB4D5079773F7 /* SpokaneNewsAlertsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F69BC8EB3D5415523876A29B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA78D70A82CBF65DB090F4A4 /* AppIcon.icon in Resources */,
+				D6AA5BDD44F552851C741148 /* Assets.xcassets in Resources */,
+				A376D2728351B081355C6D82 /* Fonts in Resources */,
+				EC64FE5D0772D6B44F5C216B /* GoogleService-Info.plist in Resources */,
+				CFC5153B6ACC615AF9D1A777 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		04F6EFF3840C95E5A42400E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B757CE8310220E09AE27653 /* NotificationService.swift in Sources */,
+				EF68DF3DB5AE29DB200EC271 /* NotificationSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46AE2DA3ACDA6D699D3FFD23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01A4F963EE180DC464A9F788 /* AccountDataTests.swift in Sources */,
+				D58D63E5BD967C070764DD7F /* AskTests.swift in Sources */,
+				F3BAEE4E6D30945B09AB0C7C /* BrowseTests.swift in Sources */,
+				5E360D5145436E27248E5D0F /* ConditionsLinksTests.swift in Sources */,
+				0D4DD27C0E5D4AA75B1C1F43 /* ErrorReportTests.swift in Sources */,
+				ADEB311D9FD6475BF9383BBA /* EventsTests.swift in Sources */,
+				066319CD83BEB1AE675B1004 /* FinalScoresTests.swift in Sources */,
+				1F2F12B106914462AC12A6C4 /* GasPriceTests.swift in Sources */,
+				0DCCB421E0875B845F417759 /* GoogleSignInTests.swift in Sources */,
+				08AAB102D0868BD76AE25C27 /* NearMeTests.swift in Sources */,
+				48DA08694327E39F699A9A1F /* NewsAlertTests.swift in Sources */,
+				6B8826E6FF187604FE673197 /* NotificationPromptTests.swift in Sources */,
+				EA1B7A2C85DB55A9D69859CD /* PushTopicsTests.swift in Sources */,
+				26CB81BB96814D754D46FF7B /* QuietHoursTests.swift in Sources */,
+				A75541E9E0759AF22659FF0B /* ReportsAndSchoolsTests.swift in Sources */,
+				E88054D8631CA5445866EF3F /* RoadPushTests.swift in Sources */,
+				38AEA237C33FE8BE7FDBCDB1 /* RoadsAndScoresTests.swift in Sources */,
+				6CD923CC5AC3AD8D13BE1477 /* SavedStoreTests.swift in Sources */,
+				46DCA8F2E5C7D43C5ABBB5B3 /* SchoolTimelineTests.swift in Sources */,
+				017D9569225B6755E1821276 /* SiteAddressTests.swift in Sources */,
+				BA5393F25295060B425B2F30 /* SiteUpdatesNov13Tests.swift in Sources */,
+				71BC1DA92C1CD7D5388E1A9B /* SkyIconTests.swift in Sources */,
+				CE2CB95EEBF959EF9F96AC60 /* StreetLineTests.swift in Sources */,
+				588251C3B84BD5696B042D25 /* TabBarTests.swift in Sources */,
+				C42EABF6B2D364C92E6BE34C /* TimelineFeedTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5C7E972F29DBB2F759812C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A31EF3AE7EE24841E53DF66 /* AccountStore.swift in Sources */,
+				16CE0EB4D8D7890F51EACE4B /* AlertCategory.swift in Sources */,
+				76372B9054AE2915D08F9618 /* AlertPreferences.swift in Sources */,
+				C1F6C86970F12D905E766516 /* AlertsStore.swift in Sources */,
+				569B6CD3E8EED2A76D2F9661 /* AppDelegate.swift in Sources */,
+				99DFAA68D83C861518616BDB /* AppRouter.swift in Sources */,
+				3FBF6AE55104927C16A6BA86 /* Appearance.swift in Sources */,
+				333DFCA57B3123F2C7FAF33B /* AskModel.swift in Sources */,
+				E4FFDE19AA6E2BC72C8739E4 /* AskPlan.swift in Sources */,
+				3922BB377AF3C05621F52F53 /* AskView.swift in Sources */,
+				7644DDEC994C9099067D71C1 /* Backend.swift in Sources */,
+				F0ED574E90C9220EFD215BCF /* BrowseState.swift in Sources */,
+				26B7A98D152BEA229C1A928A /* ClientInfo.swift in Sources */,
+				114302D554825FA3DBC49865 /* Conditions.swift in Sources */,
+				4C70402C85E4C27316E8F710 /* DayForecast.swift in Sources */,
+				89F473A7C0EB703A56CA7347 /* DisplayPrefs.swift in Sources */,
+				1C58FB5CA0CCB19D24E2686D /* EntryIcon.swift in Sources */,
+				6DAFD2226486152D27105351 /* ErrorReports.swift in Sources */,
+				D7717699D6A5F703137558CE /* EventDetailView.swift in Sources */,
+				7C768604F71110BEC41F4CBA /* EventsStore.swift in Sources */,
+				03F99698511075171AA8350F /* EventsView.swift in Sources */,
+				BE595679886D3E6F3839B657 /* FilterChips.swift in Sources */,
+				76BDAEF683B0CDC4A3649DDF /* FinalScores.swift in Sources */,
+				899997FF02F7BAE58C8FBBD6 /* ForecastDetailView.swift in Sources */,
+				424AC941A7F0E1EBB435013D /* LiveScores.swift in Sources */,
+				A01E81B30F3A8605BA83D31F /* LocalEvent.swift in Sources */,
+				1E3CB4F5217BB213EB4F9D21 /* LocationReader.swift in Sources */,
+				0BA1AE5767811D3CD262C516 /* NearMe.swift in Sources */,
+				6D8A3FD8908618F7FD624346 /* NearMeMapPicker.swift in Sources */,
+				B8E1B08CE08E07125F64FE4D /* NewsAlert.swift in Sources */,
+				02633219F678BC871C36AC2E /* NotificationPrompt.swift in Sources */,
+				7A218148829D0DDCA7BD6B42 /* NotificationSettings.swift in Sources */,
+				C7078411D98B00EBEBB7C92B /* NowView.swift in Sources */,
+				CC688608EA891676D3ED3508 /* Palette.swift in Sources */,
+				88E73F21E964C952466015A3 /* PrefsStore.swift in Sources */,
+				4984B8C5FF6FD78796CF9207 /* PushManager.swift in Sources */,
+				D666A6B163CC31F8939114AF /* ReaderAnalytics.swift in Sources */,
+				8725119E1119B46215029A55 /* ReportErrorSheet.swift in Sources */,
+				740BDC2702E8E560A1A0F5F2 /* RoadAlert.swift in Sources */,
+				22FECD00938F73F3E4687FD1 /* RoadsMap.swift in Sources */,
+				073DBE1280B261B0EF813F35 /* RoadsStore.swift in Sources */,
+				63C0EFA04F11325873A21617 /* RoadsView.swift in Sources */,
+				1D54853862252D63890875D9 /* RootView.swift in Sources */,
+				23859C98CB7621C17EC3B8B5 /* SampleData.swift in Sources */,
+				F8BA6DC21BEDCB59E479CE7D /* SavedStore.swift in Sources */,
+				494D50B2EAD9AA6F2164065F /* SavedView.swift in Sources */,
+				E01292B44DB33C71D534D2F2 /* ScannerReports.swift in Sources */,
+				8F0336A6ACA90DEB3CD6D3B1 /* SchoolCalendars.swift in Sources */,
+				18F8BCE4F1D5E22B06959A0B /* SchoolLunch.swift in Sources */,
+				6CEEA5BEA8B187055EBC3742 /* SchoolPickerSheet.swift in Sources */,
+				F5306896CA8A062E3F2A5A10 /* SchoolsStore.swift in Sources */,
+				5B06C741CF5F4AF73FB8C4A8 /* Scoreboard.swift in Sources */,
+				A49EBD05C802FDF0429538D2 /* ScoresStore.swift in Sources */,
+				A3F32F5D6427AAEB03637631 /* ScoresView.swift in Sources */,
+				DEFE84F1DF30D6AEFED9E263 /* ScreenChrome.swift in Sources */,
+				5AFD2DC0C8F77F913B13E856 /* SettingsView.swift in Sources */,
+				0F7FB1A305FBF2034D6B5572 /* SignInSheet.swift in Sources */,
+				F08D498923CD8452B3CB7E81 /* SkyIcon.swift in Sources */,
+				08FFFA5DE7E724E213C369F4 /* SkySymbol.swift in Sources */,
+				1280E1FDF79D2F6FA01A10D0 /* SpokaneNewsAlertsApp.swift in Sources */,
+				E8A61A910101EB485BE01046 /* SpokaneTime.swift in Sources */,
+				0B67C75F5A204FD1353C138E /* StoryActions.swift in Sources */,
+				83B9F82670C5A4683144A8D7 /* StoryDetailView.swift in Sources */,
+				CF8F542E0FFC5A3F5BD30177 /* StreetLine.swift in Sources */,
+				34F29EE29202E8920E5F475B /* SummarySheet.swift in Sources */,
+				18A2C22561C98FEE4ADE3F17 /* TabBar.swift in Sources */,
+				EA438BF57D6D21D73B9DEE65 /* TimelineFeed.swift in Sources */,
+				562D7B044226A88AE9119889 /* TimelineRow.swift in Sources */,
+				455E56DA1780372ACFB152D8 /* TrafficSlowdowns.swift in Sources */,
+				2A36A743BE282A9C0BA845E9 /* Typography.swift in Sources */,
+				9C23F9A22E8BB25E7D15C18C /* WeatherServiceAlerts.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1D9A39943613B2B1B463FEA7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AFF54AC78C51F11490D05E65 /* SpokaneNewsAlerts */;
+			targetProxy = 0D63F44475F476DAC81A1143 /* PBXContainerItemProxy */;
+		};
+		67C4CC7EAEF96889FA548BEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 60B7DE1AF40BE3A70FB245EC /* NotificationService */;
+			targetProxy = C6A4A3651C3CB6DCEE87FE19 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F2F537AD4CFF3E020EF5543 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SpokaneNewsAlerts/SpokaneNewsAlerts.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SpokaneNewsAlerts/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.spokanenewsalerts;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1A0241B0E1A01F2B0606E804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.spokanenewsalerts.NotificationService;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		59AF61132EBCF1E55312D912 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.spokanenewsalerts.NotificationService;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6D027336AB5EFD77C96C9B3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.spokanenewsalerts.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpokaneNewsAlerts.app/SpokaneNewsAlerts";
+			};
+			name = Release;
+		};
+		9FD7661D31252AC5C2C29A56 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.1.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B76B76E81C86907B89D4E6E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SpokaneNewsAlerts/SpokaneNewsAlerts.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SpokaneNewsAlerts/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.spokanenewsalerts;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D9C38A6D642CE33F653A01ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.1.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E43D5F21A58917E6746CBA00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.spokanenewsalerts.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpokaneNewsAlerts.app/SpokaneNewsAlerts";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4051C2837D3ABF19BACEC8E5 /* Build configuration list for PBXNativeTarget "SpokaneNewsAlertsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E43D5F21A58917E6746CBA00 /* Debug */,
+				6D027336AB5EFD77C96C9B3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6351D9EC9223072F7DFCC58F /* Build configuration list for PBXNativeTarget "NotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				59AF61132EBCF1E55312D912 /* Debug */,
+				1A0241B0E1A01F2B0606E804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C5B27C4E0411A1A1F5B1AD1 /* Build configuration list for PBXProject "SpokaneNewsAlerts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9FD7661D31252AC5C2C29A56 /* Debug */,
+				D9C38A6D642CE33F653A01ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F5B1644F439F69B0EA938731 /* Build configuration list for PBXNativeTarget "SpokaneNewsAlerts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F2F537AD4CFF3E020EF5543 /* Debug */,
+				B76B76E81C86907B89D4E6E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		40F2EAE37A22009B8FCEAC4A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.19.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3F6B9BD969C26C8C2159DC56 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		5ED1B80E51BAD151F9A57B3E /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		B8681E1471E3706DC0488A6C /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		C786DBD6B7CF1053EFB0DCC4 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		CCE681930A7ACFEFBFBA0AEF /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		CDD9536820C80FC4DB2919B6 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		DACD349E1B40762427D4558D /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		EE3A83892088C8A9BD3C817C /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 40F2EAE37A22009B8FCEAC4A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		F51AD2D4A6ED6702E3257E3F /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C29A5C5A8A5551DCAF4EBCE5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 89D39ED69452102344B5C1BB /* Project object */;
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The name under the icon, as on iOS. The store listing is "Today in Spokane: Local News". -->
+    <string name="app_name">Spokane</string>
+</resources>

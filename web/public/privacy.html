@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F6F4F0" />
+  <script>
+    // The reader's saved light/dark choice from the site, else the device's.
+    (function () {
+      var choice = "system";
+      try { choice = (JSON.parse(localStorage.getItem("sna.prefs.v1") || "{}").theme) || "system"; } catch (e) {}
+      var dark = choice === "dark" || (choice !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      if (dark) document.querySelector('meta[name="theme-color"]').setAttribute("content", "#151412");
+    })();
+  </script>
+  <title>Privacy Policy · Today in Spokane</title>
+  <meta name="description" content="How Today in Spokane (website, iPhone app and Android app) handles your information." />
+  <link rel="icon" type="image/svg+xml" href="/app-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F6F4F0; --fill: #EFECE6; --ink: #1C1A17; --body: #33302B; --secondary: #5E5952; --rule: #E4E0D8;
+      --serif: "Newsreader", Georgia, serif; --sans: "Public Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    }
+    :root[data-theme="dark"] { --paper: #151412; --fill: #24221F; --ink: #F2EFE9; --body: #D9D5CD; --secondary: #ABA499; --rule: #2A2724; }
+    html, body { margin: 0; background: var(--paper); }
+    body { font-family: var(--sans); color: var(--body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+    .back { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--secondary); text-decoration: none; }
+    .back:hover { color: var(--ink); }
+    h1 { font-family: var(--serif); font-weight: 600; font-size: 40px; line-height: 1.1; color: var(--ink); margin: 20px 0 6px; }
+    .updated { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--secondary); margin: 0 0 28px; }
+    h2 { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+         border-top: 1px solid var(--rule); padding-top: 18px; margin: 36px 0 10px; }
+    h3 { font-family: var(--sans); font-weight: 600; font-size: 16px; color: var(--ink); margin: 22px 0 4px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--ink); }
+    b { color: var(--ink); font-weight: 600; }
+    .summary { background: var(--fill); border-radius: 12px; padding: 16px 20px; }
+    .summary ul { margin: 0; }
+    .summary li:last-child { margin-bottom: 0; }
+  </style>
+  <script>
+    // Usage statistics for this page too (Google Analytics, the same property as the site), only on the live site.
+    if (/(^|\.)todayinspokane\.com$|^spokane-news-alerts\.(web\.app|firebaseapp\.com)$/.test(location.hostname)) {
+      var tag = document.createElement("script");
+      tag.async = true;
+      tag.src = "https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX";
+      document.head.appendChild(tag);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", "G-XXXXXXXXXX", { page_title: "Privacy policy" });
+    }
+  </script>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← Today in Spokane</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective November 28, 2026</p>
+
+  <p>Today in Spokane is a local news-alert service: the website at <a href="https://todayinspokane.com">todayinspokane.com</a>
+    , the Today in Spokane iPhone app and the Today in Spokane Android app. It is made by Tower Mountain Studios ("we", "us"). This policy explains what
+    information we collect, why, who helps us handle it, and how you can delete it.</p>
+
+  <div class="summary">
+    <ul>
+      <li>You can read everything <b>without an account</b>.</li>
+      <li>An account is optional. It keeps your saved stories and settings in sync across your devices.</li>
+      <li>We <b>don't sell</b> your information, <b>don't show ads</b>, and <b>don't track you</b> across other apps or websites.</li>
+      <li>If you turn on alerts near you, <b>your location stays on your phone</b>.</li>
+      <li>You can <b>delete your account</b> and its data at any time in Settings.</li>
+    </ul>
+  </div>
+
+  <h2>What we collect</h2>
+
+  <h3>When you just read</h3>
+  <p>Reading needs no account, and we don't ask who you are. Like any website or app, the services that deliver our
+    pages (listed below) receive your device's IP address and basic browser or device information in order to send
+    you the content.</p>
+
+  <h3>If you create an account</h3>
+  <ul>
+    <li><b>Sign-in details:</b> your email address and how you signed in (email and password, Google, or Sign in with
+      Apple). If you use Sign in with Apple and choose to hide your email, we only receive Apple's private relay address.
+      Passwords are handled by Firebase Authentication; we never see them.</li>
+    <li><b>Your name</b>, if you give it when signing up, or if Google or Apple share it at sign-in.</li>
+    <li><b>Saved stories and settings:</b> the stories you save, the alert categories you follow, your light or dark
+      choice, and any schools you pick for the school calendar.</li>
+    <li><b>App details:</b> which platform you use (website or iPhone), the app version, your device model, its operating
+      system version, your language and time zone, and when you signed up and last used the service. This helps us
+      support the versions people actually use and fix problems.</li>
+  </ul>
+  <p>We don't store your IP address, precise location or any advertising identifier with your account.</p>
+
+  <h3>When you report an error</h3>
+  <p>"Report error" on a story or road closure sends us the item you reported, the reasons you picked, anything you
+    type in the message box, the platform and app version, and, if you're signed in, your account's ID. Please don't
+    include personal details in the message.</p>
+
+  <h3>When you ask a question</h3>
+  <p>The search box takes a plain question, such as "What could I take my kids to this weekend?". A language model
+    sorts the question into a search, and the listings you see are our own. Where your phone or browser has a model
+    of its own (Apple Intelligence on an iPhone, Gemini Nano in Chrome or on an Android phone), the question is read
+    there and <b>doesn't leave your device</b>. Where it doesn't, the question's words and the day's date may be
+    sent to Google's Gemini (through Firebase AI Logic) to be read. Nothing else goes with it: not your name, your
+    account or your location. Please don't put personal details in a question.</p>
+
+  <h3>Notifications (iPhone app)</h3>
+  <p>If you allow notifications, Apple and Firebase Cloud Messaging give the app a notification token so alerts can
+    reach your phone. Alerts are sent by topic: the categories you follow (for example fire or traffic) and daily
+    summaries. The token isn't linked to your account or your name. You can turn notifications off at any time in
+    the app or in your iPhone's Settings.</p>
+
+  <h3>Alerts near you (iPhone app, optional)</h3>
+  <p>If you choose "Only alerts near me" with your current location, the app asks for permission to use your location
+    <b>only while the app is open</b>. Your location <b>never leaves your phone</b>. The app works out which map square
+    you're in (about 0.7 miles across) and follows that square's alert topic, so the only thing that reaches us is
+    that rough square, not your position. You can pick a spot on the map instead of sharing your location, and you
+    can turn the feature off at any time.</p>
+
+  <h3>Usage statistics</h3>
+  <p>We use Google Analytics for Firebase to count how many people read Today in Spokane and which screens and stories
+    are viewed, so we know what's useful. Google collects things like the pages, screens and stories viewed, how long
+    they're read, which buttons and links are used (such as Save, Share or a link to another site), settings you
+    change, words typed into search (we leave out anything that looks like an email address or a phone or house
+    number), device type, operating system, app version, and a rough location (city or region) estimated from your
+    IP address. It uses a random ID for each installation or browser rather than your name or email.</p>
+  <p>We may share <b>totals</b> from these statistics with advertisers and partners, for example how many people read
+    Today in Spokane in a month or which sections are read most. Totals never identify you. We don't use these
+    statistics to show you targeted ads, and the iPhone app does not use Apple's advertising identifier.</p>
+
+  <h3>Stored on your device</h3>
+  <p>The website keeps your settings and saved stories in your browser's local storage, so they work without an
+    account. You can clear them by clearing your browser's site data.</p>
+
+  <h2>How we use it</h2>
+  <ul>
+    <li>To run the service: show stories, save and sync your stories and settings, and send the alerts you chose.</li>
+    <li>To fix mistakes in stories and road closures you report.</li>
+    <li>To understand how the service is used and to keep it working, secure and up to date.</li>
+    <li>To reply if you contact us.</li>
+  </ul>
+  <p>We don't sell or rent your information, and we don't share anything that identifies you with advertisers or data brokers.</p>
+
+  <h2>Services that help us</h2>
+  <p>These companies process information for us, under their own privacy policies:</p>
+  <ul>
+    <li><b>Google Firebase</b> (Authentication, Cloud Firestore, Cloud Functions, Hosting and Cloud Messaging): accounts,
+      saved data, website hosting and notifications. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
+    <li><b>Google Analytics for Firebase:</b> usage statistics. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><b>Google Gemini</b>, through Firebase AI Logic and Firebase App Check: reads a question typed into search when
+      your device can't read it itself.</li>
+    <li><b>Google</b> and <b>Apple</b>, if you sign in with them. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+    <li><b>Apple Push Notification service:</b> delivers notifications to iPhones.</li>
+    <li><b>Google Fonts</b> (the website's typefaces) and <b>OpenStreetMap</b> (map images): your browser loads these
+      directly, so they receive your IP address. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap privacy</a></li>
+  </ul>
+  <p>Some stories and pages link to other websites. Those sites have their own privacy policies.</p>
+  <p>We may disclose information if the law requires it, or to protect the safety of our users or the service.</p>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li><b>Account information, saved stories and settings:</b> until you delete your account.</li>
+    <li><b>Error reports:</b> as long as we need them to check and correct the story, then they may be deleted.</li>
+    <li><b>Usage statistics:</b> kept by Google Analytics for no more than 14 months.</li>
+    <li><b>Notification topics:</b> until you turn notifications off or delete the app.</li>
+  </ul>
+
+  <h2>Your choices and deleting your data</h2>
+  <ul>
+    <li><b>Delete your account</b> at any time: Settings → Account → Delete account, on the website or in the app. This
+      deletes your account, saved stories, settings and app details right away.</li>
+    <li><b>Change your settings or saved stories</b> at any time in the app or on the website.</li>
+    <li><b>Turn off notifications or location</b> in the app or in your iPhone's Settings.</li>
+    <li><b>Ask us</b> for a copy of your information, to correct it, or to delete something, including error reports you
+      sent, by emailing <a href="mailto:hello@towermountainstudios.com">hello@towermountainstudios.com</a>. We'll reply within 30 days.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Today in Spokane is a general news service and isn't directed to children under 13. We don't knowingly collect
+    personal information from children under 13. If you believe a child has created an account, email us and we'll
+    delete it.</p>
+
+  <h2>People named in the news</h2>
+  <p>Stories are short summaries of local news. If a story is about you and you think it's wrong or shouldn't name
+    you, use "Report error" on the story or email us, and we'll review it.</p>
+
+  <h2>Security</h2>
+  <p>Information is sent over encrypted connections (HTTPS) and stored with Google Firebase. Each person's saved
+    stories and settings can only be read by their own signed-in account. No service is perfectly secure, but we take
+    reasonable steps to protect your information.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change this policy, we'll update it here and change the date at the top. If a change affects how we use
+    information you've already given us, we'll tell you in the app or on the website first.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests about your privacy: <a href="mailto:hello@towermountainstudios.com">hello@towermountainstudios.com</a></p>
+  <p>Anything else: see <a href="/contact">Contact us</a>.</p>
+  <p>Tower Mountain Studios</p>
+</main>
+</body>
+</html>

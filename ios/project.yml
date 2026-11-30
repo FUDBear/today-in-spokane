@@ -1,0 +1,158 @@
+name: SpokaneNewsAlerts
+
+options:
+  bundleIdPrefix: com.tms
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.1.1"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: YOUR_TEAM_ID
+
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    # 12.19 has the hybrid on-device / cloud models the Ask search uses.
+    from: "12.19.0"
+  # Sign in with Google, for accounts made on the website (which has no Sign in with Apple).
+  GoogleSignIn:
+    url: https://github.com/google/GoogleSignIn-iOS
+    from: "9.0.0"
+
+targets:
+  SpokaneNewsAlerts:
+    type: application
+    platform: iOS
+    sources:
+      - path: SpokaneNewsAlerts
+        excludes:
+          - Resources/Fonts
+          - Resources/AppIcon.icon
+      # The app icon, made in Icon Composer (Liquid Glass). Xcode builds the older flat icon sizes
+      # for iOS 18 from it. Its name matches ASSETCATALOG_COMPILER_APPICON_NAME (AppIcon).
+      - path: SpokaneNewsAlerts/Resources/AppIcon.icon
+        type: file
+        buildPhase: resources
+      # Folder reference: every .ttf dropped in here ships with the app, no project edit needed.
+      - path: SpokaneNewsAlerts/Resources/Fonts
+        type: folder
+    dependencies:
+      - package: Firebase
+        product: FirebaseCore
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: Firebase
+        product: FirebaseMessaging
+      - package: Firebase
+        product: FirebaseAuth
+      # registerClient: keeps the reader's profile (platform, version, device) on the server.
+      - package: Firebase
+        product: FirebaseFunctions
+      # Analytics without the advertising ID: counts readers, no tracking prompt.
+      - package: Firebase
+        product: FirebaseAnalyticsCore
+      # Ask: plain-sentence questions read by Apple's on-device model, or Gemini where the phone
+      # has none (Firebase AI Logic hybrid inference). App Check is what lets the app call it.
+      - package: Firebase
+        product: FirebaseAILogic
+      - package: Firebase
+        product: FirebaseAppCheck
+      - package: GoogleSignIn
+        product: GoogleSignIn
+      - target: NotificationService
+    info:
+      path: SpokaneNewsAlerts/Info.plist
+      properties:
+        # Google's sign-in page hands back to the app through this address: REVERSED_CLIENT_ID in
+        # GoogleService-Info.plist (a test checks the two match).
+        CFBundleURLTypes:
+          - CFBundleTypeRole: Editor
+            CFBundleURLSchemes:
+              - com.googleusercontent.apps.YOUR_REVERSED_CLIENT_ID
+        CFBundleDisplayName: Spokane
+        # The name iOS uses in its own prompts ("Spokane" wants to use google.com to sign in).
+        CFBundleName: Spokane
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        NSLocationWhenInUseUsageDescription: To send you only alerts near you. Your location stays on your phone.
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIBackgroundModes:
+          - remote-notification
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        # Tabs are logged by name in ReaderAnalytics; automatic reporting would only see SwiftUI's hosting controllers.
+        FirebaseAutomaticScreenReportingEnabled: false
+    entitlements:
+      path: SpokaneNewsAlerts/SpokaneNewsAlerts.entitlements
+      properties:
+        aps-environment: development
+        com.apple.developer.applesignin:
+          - Default
+        com.apple.security.application-groups:
+          - group.com.tms.spokanenewsalerts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tms.spokanenewsalerts
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        OTHER_LDFLAGS: ["$(inherited)", "-ObjC"]
+
+  # Sets the icon badge and applies quiet hours to each incoming push.
+  NotificationService:
+    type: app-extension
+    platform: iOS
+    sources:
+      - NotificationService
+      - SpokaneNewsAlerts/Shared
+    info:
+      path: NotificationService/Info.plist
+      properties:
+        CFBundleDisplayName: Spokane Alerts Notifications
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.usernotifications.service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).NotificationService
+    entitlements:
+      path: NotificationService/NotificationService.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.tms.spokanenewsalerts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tms.spokanenewsalerts.NotificationService
+        TARGETED_DEVICE_FAMILY: "1"
+
+  SpokaneNewsAlertsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - SpokaneNewsAlertsTests
+    dependencies:
+      - target: SpokaneNewsAlerts
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.tms.spokanenewsalerts.tests
+
+schemes:
+  SpokaneNewsAlerts:
+    build:
+      targets:
+        SpokaneNewsAlerts: all
+        SpokaneNewsAlertsTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SpokaneNewsAlertsTests

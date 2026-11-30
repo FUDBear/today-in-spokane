@@ -1,0 +1,29 @@
+# Build and IDE state
+/.gradle/
+/.kotlin/
+/**/build/
+/.idea/
+*.iml
+/captures/
+.externalNativeBuild/
+.cxx/
+*.log
+**/.DS_Store
+
+# Machine-local and secret files: never commit these
+/local.properties
+/app/google-services.json
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+/.env
+/.env.*
+*service-account*.json
+*serviceAccount*.json
+
+# Release outputs
+*.apk
+*.aab
+/app/release/

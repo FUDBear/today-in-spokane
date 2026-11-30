@@ -1,0 +1,21 @@
+# Each builder's own Firebase settings and keys: never commit these
+google-services.json
+GoogleService-Info.plist
+.env.local
+.env.*.local
+.env.production
+local.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+
+# Build output
+node_modules/
+dist/
+build/
+.gradle/
+DerivedData/
+
+.DS_Store
