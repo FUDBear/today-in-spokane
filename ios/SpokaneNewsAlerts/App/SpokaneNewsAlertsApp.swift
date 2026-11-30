@@ -21,11 +21,14 @@ struct SpokaneNewsAlertsApp: App {
     @State private var locations = LocationReader()
 
     init() {
-        #if DEBUG
         // Firebase AI Logic (the Ask search's cloud model) only answers apps that pass App Check.
-        // Debug builds pass with a debug token: it is printed to the console on first launch and
-        // has to be added in the Firebase console (App Check > Apps > Manage debug tokens).
+        // App Store builds pass with App Attest (registered under App Check > Apps in the Firebase
+        // console). Debug builds pass with a debug token: it is printed to the console on first
+        // launch and has to be added there under Manage debug tokens.
+        #if DEBUG
         AppCheck.setAppCheckProviderFactory(AppCheckDebugProviderFactory())
+        #else
+        AppCheck.setAppCheckProviderFactory(AppAttestFactory())
         #endif
         FirebaseApp.configure()
         Self.runAskProbe()
@@ -168,5 +171,12 @@ struct SpokaneNewsAlertsApp: App {
         #else
         .firestore
         #endif
+    }
+}
+
+/// App Check for App Store builds: Apple's App Attest, so only this app can reach Firebase AI Logic.
+private final class AppAttestFactory: NSObject, AppCheckProviderFactory {
+    func createProvider(with app: FirebaseApp) -> AppCheckProvider? {
+        AppAttestProvider(app: app)
     }
 }

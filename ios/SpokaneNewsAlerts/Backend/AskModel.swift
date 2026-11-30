@@ -37,17 +37,12 @@ enum AskModel {
         FirebaseAI.SystemLanguageModel.default.isAvailable
     }
 
-    /// Whether a question may go to Gemini when the phone can't read it. Debug builds only for
-    /// now: an App Store build stays on the phone until the Firebase project has AI Logic turned
-    /// on, the app has a production App Check provider, and the privacy page says a question may
-    /// be sent to Google (docs/ask.md, docs/pc-requests.md item 6). Then this becomes `true`.
-    static var usesCloud: Bool {
-        #if DEBUG
-        true
-        #else
-        false
-        #endif
-    }
+    /// Whether a question may go to Gemini when the phone can't read it: always, since 1.1.2.
+    /// Firebase AI Logic is on in the project, App Store builds pass App Check with App Attest
+    /// (debug builds with a debug token, SpokaneNewsAlertsApp.init), and the privacy page says a
+    /// question may be sent to Google. The search box says so before anything is sent
+    /// (`SearchHeader.readerNote`).
+    static let usesCloud = true
 
     /// True when Gemini can be asked: the cloud is allowed, and the phone can ask for the
     /// structured answers it gives (iOS 26).

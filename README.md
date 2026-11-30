@@ -31,9 +31,9 @@ or names. The app then searches what it already has, so every result is a real l
 model hands back is cleaned and held to the question's own words, because a small model adds
 things nobody asked for.
 
-Public builds read a question on the device, or by its words, and send nothing to the cloud.
-Development builds use the full hybrid path. Each platform's Ask doc says how to turn the cloud
-path on.
+Public builds use the full hybrid path on all three platforms: the iPhone app from 1.1.2, the
+Android app from 1.1.0, and the website. Cloud calls pass Firebase App Check: App Attest on the
+iPhone, Play Integrity on Android and reCAPTCHA v3 on the web. Development builds use debug tokens.
 
 | | Reads the question | Searches | Checks |
 |---|---|---|---|

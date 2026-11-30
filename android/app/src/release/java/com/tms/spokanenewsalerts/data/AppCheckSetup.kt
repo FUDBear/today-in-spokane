@@ -1,9 +1,15 @@
 package com.tms.spokanenewsalerts.data
 
+import com.google.firebase.appcheck.FirebaseAppCheck
+import com.google.firebase.appcheck.playintegrity.PlayIntegrityAppCheckProviderFactory
+
 /**
- * Release builds do not ask Gemini yet (`AskModel.usesCloud`), so they carry no App Check provider.
- * When they do, install Play Integrity's here (docs/ASK.md).
+ * Play builds prove themselves to Firebase with Play Integrity before a question may go to Gemini.
+ * The app is registered under App Check > Apps > Play Integrity in the Firebase console
+ * (docs/ASK.md). Debug builds use a debug token instead (src/debug).
  */
 object AppCheckSetup {
-    fun install() = Unit
+    fun install() {
+        FirebaseAppCheck.getInstance().installAppCheckProviderFactory(PlayIntegrityAppCheckProviderFactory.getInstance())
+    }
 }

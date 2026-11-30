@@ -50,14 +50,14 @@ not yet.
   a debug token in Logcat (tag `DebugAppCheckProvider`); add it under App Check > Apps > the
   Android app > Manage debug tokens. Never commit a debug token.
 
-**Play builds do not use the cloud model yet** (`AskModel.usesCloud` is true only in debug builds;
-`app/src/release/.../AppCheckSetup.kt` does nothing). They read a question on the phone when it has
-Gemini Nano ready, and by its words when it doesn't, so nothing is sent to Google. Turn it on once:
-
-- AI Logic is on in the console;
-- the app has a production App Check provider (add `firebase-appcheck-playintegrity` and install
-  `PlayIntegrityAppCheckProviderFactory` in the release `AppCheckSetup`);
-- Play's Data safety form says a question may be sent to Google (the privacy page already does).
+**Every build uses the whole hybrid, since 1.1.0** (`AskModel.usesCloud` is true whenever Firebase
+is configured). A phone with Gemini Nano ready reads a question itself and falls back to Gemini
+only when its model fails; any other phone sends the question's words (and today's date) to
+Gemini. The Ask screen says which before anything is sent. Play builds pass App Check with
+**Play Integrity** (`app/src/release/.../AppCheckSetup.kt`); register the Android app under
+App Check > Apps > Play Integrity. Play's Data safety form must say a question may be sent to
+Google (the privacy page already does). With AI Logic off or App Check failing, Gemini's error
+falls back to reading the words.
 
 ## The phone's own model
 

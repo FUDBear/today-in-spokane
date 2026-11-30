@@ -238,8 +238,8 @@ Before (under the Ask row) and after (under the answer), in the platform's own w
 
 After a model read it, add: "The listings are the app’s own: the model only sorts the question."
 
-A public build only ever shows the first row without its second sentence ("Read on this
-<device>.") or the third row: see "What goes out to the public" under Start here.
+Public builds use all three rows, as development builds do (since Nov 30: iPhone 1.1.2, Android
+1.1.0 and the website).
 
 ## 8. Firebase
 
