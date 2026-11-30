@@ -1,5 +1,9 @@
 # Today in Spokane
 
+<p align="center"><img src="docs/media/ask-banner.gif" alt="Ask in plain English: on the device first, Gemini in the cloud as the fallback" width="860"></p>
+
+**Demo video (2:58):** https://youtu.be/JieXv6PAkEI · **Devpost:** https://devpost.com/software/today-in-spokane
+
 Local news alerts for Spokane, Washington: fires, traffic, weather, road closures, events, scores
 and school calendars, on the web at [todayinspokane.com](https://todayinspokane.com), on Android and
 on the iPhone.
@@ -45,6 +49,13 @@ The three apps are written in three languages, so what they must do alike is wri
 [docs/ask-spec.md](docs/ask-spec.md): the form, the instructions word for word, the cleaning, the
 search and the checks. Per platform: [website](docs/ask-web.md), [Android](android/docs/ASK.md),
 [iPhone](ios/docs/ask.md).
+
+## Gallery
+
+| | |
+|---|---|
+| <img src="docs/media/read-on-iphone.jpg" alt="A question read on the iPhone by Apple's on-device model"> | <img src="docs/media/three-platforms.jpg" alt="The website and Android app beside the iPhone, with each platform's on-device model, cloud fallback and App Check"> |
+| <img src="docs/media/ask.jpg" alt="Ask: the device's model first, Gemini in the cloud next, the question's words last"> | <img src="docs/media/timeline.jpg" alt="The Now timeline of today's alerts"> |
 
 ## What is here
 
